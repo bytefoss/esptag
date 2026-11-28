@@ -1,0 +1,12 @@
+# Build output — regenerate with ./build.sh. Every firmware image embeds the Fast Pair
+# anti-spoofing key, so build output must never be committed.
+build_*/
+
+# Credentials and local identity override — never commit.
+secrets.env
+sdkconfig.local
+
+*.bin
+*.uf2
+__pycache__/
+.DS_Store
