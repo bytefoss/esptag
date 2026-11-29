@@ -1,0 +1,13 @@
+# Low-power light sleep: the CPU and the BLE controller sleep between advertising events to cut idle
+# current. The main crystal is used as the low-power clock, so no external 32.768 kHz crystal is
+# needed. A board that has one (plus CONFIG_RTC_CLK_SRC_EXT_CRYS) would reach a lower, steadier floor.
+CONFIG_BT_LE_SLEEP_ENABLE=y
+CONFIG_BT_LE_LP_CLK_SRC_MAIN_XTAL=y
+CONFIG_PM_ENABLE=y
+CONFIG_PM_DFS_INIT_AUTO=y
+CONFIG_PM_POWER_DOWN_CPU_IN_LIGHT_SLEEP=y
+CONFIG_FREERTOS_USE_TICKLESS_IDLE=y
+CONFIG_FREERTOS_HZ=1000
+CONFIG_FREERTOS_IDLE_TIME_BEFORE_SLEEP=3
+CONFIG_ESP_MODEM_CLOCK_ENABLE_CHECKING=y
+CONFIG_ESP_PHY_MAC_BB_PD=y

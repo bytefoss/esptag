@@ -1,0 +1,17 @@
+# Optional local identity override. Copy to `sdkconfig.local` (gitignored) to make the tag report a
+# specific product's identity instead of the generic defaults in main/Kconfig.projbuild.
+#
+# Find Hub reads the firmware version over DULT and compares it with what your model ID is registered
+# with in the Nearby Device Console, so set the firmware revision to match, or provisioning is refused
+# with FIRMWARE_OUT_OF_DATE.
+#
+# After editing this file, delete build_<target>/sdkconfig so the new values take effect.
+
+CONFIG_ESPTAG_MANUFACTURER_NAME="Acme"
+CONFIG_ESPTAG_MODEL_NAME="Acme Tag"
+CONFIG_ESPTAG_FIRMWARE_REVISION="1.0.0"
+
+# You can also override any other option, e.g. the pins, TX power, or the calibrated 0 m power:
+# CONFIG_ESPTAG_BUTTON_GPIO=9
+# CONFIG_ESPTAG_LED_GPIO=15
+# CONFIG_ESPTAG_CALIBRATED_TX_POWER=-7

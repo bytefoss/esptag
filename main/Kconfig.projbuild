@@ -1,0 +1,44 @@
+menu "esptag"
+
+config ESPTAG_BUTTON_GPIO
+	int "Button GPIO (pressed = low)"
+	default 9
+	help
+	  Short press toggles pairing mode or stops ringing. Hold 10 s for a factory reset.
+	  GPIO 9 is the BOOT button on ESP32-C6 dev boards.
+
+config ESPTAG_LED_GPIO
+	int "Status LED GPIO"
+	default 15
+	help
+	  Blinks slowly in pairing mode, fast while ringing, solid once the tag is in Find Hub.
+
+config ESPTAG_LED_ACTIVE_LOW
+	bool "Status LED is on when the pin is low"
+	default n
+
+config ESPTAG_TX_POWER_DBM
+	int "Advertising transmit power [dBm]"
+	default 8
+
+config ESPTAG_CALIBRATED_TX_POWER
+	int "Transmit power as received at 0 m [dBm]"
+	range -100 20
+	default -7
+	help
+	  Reported to the phone, which uses it to judge distance. It depends on the board's antenna,
+	  so tune it per board: the default is the transmit power minus the 15 dB loss the nRF build uses.
+
+config ESPTAG_FIRMWARE_REVISION
+	string "Firmware revision reported to Find Hub"
+	default "1.0.0"
+
+config ESPTAG_MANUFACTURER_NAME
+	string "Manufacturer name reported over DULT"
+	default "esptag"
+
+config ESPTAG_MODEL_NAME
+	string "Model name reported over DULT"
+	default "esptag"
+
+endmenu

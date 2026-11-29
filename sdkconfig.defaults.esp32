@@ -1,0 +1,20 @@
+# Classic ESP32 (Bluetooth 4.2): no extended advertising, so the firmware uses one legacy
+# advertiser (see main.c). The dual-mode controller is set to BLE-only to save memory.
+CONFIG_BTDM_CTRL_MODE_BLE_ONLY=y
+CONFIG_BTDM_CTRL_MODE_BR_EDR_ONLY=n
+CONFIG_BTDM_CTRL_MODE_BTDM=n
+
+# No extended advertising on classic ESP32 (BLE 4.2): use the legacy single-advertiser path.
+CONFIG_BT_NIMBLE_EXT_ADV=n
+
+# Pins for a common ESP32 devkit: BOOT button on GPIO0 (read only at runtime), on-board LED on GPIO2.
+CONFIG_ESPTAG_BUTTON_GPIO=0
+CONFIG_ESPTAG_LED_GPIO=2
+
+# BLE modem sleep: the radio sleeps between advertising events, using the main crystal as the
+# low-power clock (no extra hardware). Full light sleep on the classic ESP32 would additionally need
+# an external 32.768 kHz crystal (CONFIG_BTDM_CTRL_LPCLK_SEL_EXT_32K_XTAL + CONFIG_RTC_CLK_SRC_EXT_CRYS),
+# which most dev boards don't have; with the main crystal, light sleep is not supported.
+CONFIG_BTDM_CTRL_MODEM_SLEEP=y
+CONFIG_BTDM_CTRL_MODEM_SLEEP_MODE_ORIG=y
+CONFIG_BTDM_CTRL_LPCLK_SEL_MAIN_XTAL=y
