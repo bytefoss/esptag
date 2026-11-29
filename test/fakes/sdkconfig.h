@@ -1,0 +1,11 @@
+#ifndef FAKE_SDKCONFIG_H
+#define FAKE_SDKCONFIG_H
+/* Compile-time identity the firmware normally gets from Kconfig. */
+#define FP_MODEL_ID 0x123456
+#define FP_ANTI_SPOOFING_KEY_HEX "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+#define CONFIG_ESPTAG_CALIBRATED_TX_POWER (-7)
+#define CONFIG_ESPTAG_FIRMWARE_REVISION "2.0.1"
+#define CONFIG_ESPTAG_MANUFACTURER_NAME "testmaker"
+#define CONFIG_ESPTAG_MODEL_NAME "testtag"
+#define CONFIG_BT_NIMBLE_MAX_CONNECTIONS 2
+#endif
