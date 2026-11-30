@@ -29,6 +29,14 @@ pair and register in Find Hub on real hardware.
   <em>A classic ESP32 running esptag: pairing through the Android Fast Pair sheet (left), then located live in Google Find Hub (right).</em>
 </p>
 
+**Tested end to end on real hardware** — both boards were paired from a phone, added to the finding
+network, located remotely, rung on demand, and reset; the protocol parsers are additionally fuzzed on
+the host.
+
+The demo was produced with a Fast Pair model ID and anti-spoofing key that aren't mine to share, so
+they're not in this repo. To reproduce it you'll need your own registered credentials — see
+[Bring your own Fast Pair credentials](#you-must-bring-your-own-fast-pair-credentials).
+
 > **Disclaimer.** This is an independent hobby project, not affiliated with or endorsed by Google. You
 > must supply your own Google-registered Fast Pair credentials, and using them is subject to Google's
 > program terms (see below). Don't impersonate another company's product. No warranty.
