@@ -17,8 +17,17 @@ specifications and the IETF
 [DULT](https://datatracker.ietf.org/doc/html/draft-ietf-dult-accessory-protocol) draft, on
 **ESP-IDF + NimBLE**. It shares no code with any vendor SDK.
 
-Verified on an **ESP32-C6** and a **classic ESP32**: both pair and register in Find Hub on real
-hardware.
+Verified on an **ESP32-C6** and a **classic ESP32** (the original ESP32-WROOM, Bluetooth 4.2): both
+pair and register in Find Hub on real hardware.
+
+<p align="center">
+  <img src="assets/fast-pair-sheet.jpg" alt="The Android Fast Pair pairing sheet appearing next to an ESP32 dev board, ready to connect" width="300">
+  &nbsp;&nbsp;
+  <img src="assets/find-hub-located.jpg" alt="A classic ESP32 dev board located in Google Find Hub as “ESPtag” — shown on the map, “Near you right now”, with Play sound and Battery OK" width="300">
+</p>
+<p align="center">
+  <em>A classic ESP32 running esptag: pairing through the Android Fast Pair sheet (left), then located live in Google Find Hub (right).</em>
+</p>
 
 > **Disclaimer.** This is an independent hobby project, not affiliated with or endorsed by Google. You
 > must supply your own Google-registered Fast Pair credentials, and using them is subject to Google's
