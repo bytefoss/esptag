@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="How esptag works: pair, beacon, crowd-locate, retrieve, over Google's Find Hub network">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6e7681"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="470" fill="none"/>
+  <text x="24" y="44" font-size="17" font-weight="700" fill="#e6edf3">How esptag works: the Find Hub locate loop</text>
+
+  <g>
+    <rect x="24" y="84" width="204" height="196" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="48" cy="110" r="13" fill="#4493f8"/>
+    <text x="48" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
+    <text x="69" y="115" font-size="15" font-weight="700" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">Pair</text>
+    
+    <rect x="86" y="128" width="24" height="44" rx="4" fill="none" stroke="#4493f8" stroke-width="2"/>
+    <line x1="92" y1="164" x2="104" y2="164" stroke="#4493f8" stroke-width="2"/>
+    <rect x="142" y="132" width="22" height="36" rx="6" fill="none" stroke="#4493f8" stroke-width="2"/>
+    <circle cx="153" cy="140" r="3" fill="none" stroke="#4493f8" stroke-width="2"/>
+    <path d="M 116 145 H 134 M 130 141 l 5 4 l -5 4" fill="none" stroke="#4493f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 134 157 H 116 M 120 153 l -5 4 l 5 4" fill="none" stroke="#4493f8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="40" y="206" font-size="11.5" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><tspan x="40">Owner pairs the tag via the</tspan><tspan x="40" dy="16">Android Fast Pair sheet. The</tspan><tspan x="40" dy="16">account key and identity key</tspan><tspan x="40" dy="16">are stored on the tag.</tspan></text>
+  </g>
+  <g>
+    <rect x="260" y="84" width="204" height="196" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="284" cy="110" r="13" fill="#4493f8"/>
+    <text x="284" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">2</text>
+    <text x="305" y="115" font-size="15" font-weight="700" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">Beacon</text>
+    
+    <rect x="328" y="132" width="22" height="36" rx="6" fill="none" stroke="#4493f8" stroke-width="2"/>
+    <circle cx="339" cy="140" r="3" fill="none" stroke="#4493f8" stroke-width="2"/>
+    <path d="M 360 140 A 10 10 0 0 1 360 160" fill="none" stroke="#4493f8" stroke-width="2" opacity="1.00"/>
+    <path d="M 360 132 A 18 18 0 0 1 360 168" fill="none" stroke="#4493f8" stroke-width="2" opacity="0.78"/>
+    <path d="M 360 124 A 26 26 0 0 1 360 176" fill="none" stroke="#4493f8" stroke-width="2" opacity="0.56"/>
+    <text x="276" y="206" font-size="11.5" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><tspan x="276">The tag broadcasts an</tspan><tspan x="276" dy="16">encrypted ID over BLE every</tspan><tspan x="276" dy="16">2s, rotating every ~17 min so</tspan><tspan x="276" dy="16">it can't be tracked over time.</tspan></text>
+  </g>
+  <g>
+    <rect x="496" y="84" width="204" height="196" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="520" cy="110" r="13" fill="#4493f8"/>
+    <text x="520" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">3</text>
+    <text x="541" y="115" font-size="15" font-weight="700" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">Crowd-locate</text>
+    
+    <path d="M 571 155 a 10 10 0 0 1 3 -17 a 14 14 0 0 1 26 -3 a 12 12 0 0 1 23 2 a 10 10 0 0 1 2 18 Z"
+          fill="#121d2f" stroke="#4493f8" stroke-width="2" stroke-linejoin="round"/>
+    <text x="599" y="149" text-anchor="middle" font-size="10" font-weight="600" fill="#4493f8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">Google</text>
+    <path d="M 587 175 v -11 m 0 0 l -3 3 m 3 -3 l 3 3" stroke="#3fb950" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 609 175 v -11 m 0 0 l -3 3 m 3 -3 l 3 3" stroke="#3fb950" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="512" y="206" font-size="11.5" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><tspan x="512">Any nearby Android silently</tspan><tspan x="512" dy="16">hears the beacon, wraps its</tspan><tspan x="512" dy="16">own GPS fix in the tag's key,</tspan><tspan x="512" dy="16">and uploads it to Google.</tspan></text>
+  </g>
+  <g>
+    <rect x="732" y="84" width="204" height="196" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="756" cy="110" r="13" fill="#4493f8"/>
+    <text x="756" y="115" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">4</text>
+    <text x="777" y="115" font-size="15" font-weight="700" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">Retrieve</text>
+    
+    <rect x="800" y="130" width="68" height="44" rx="5" fill="none" stroke="#4493f8" stroke-width="2"/>
+    <path d="M 800 152 q 16 -14 30 -2 q 14 12 38 0" fill="none" stroke="#9198a1" stroke-width="1.6" opacity="0.8"/>
+    <path d="M 840 134 a 11 11 0 0 1 11 11 c 0 8 -11 19 -11 19 c 0 0 -11 -11 -11 -19 a 11 11 0 0 1 11 -11 Z" fill="#4493f8" stroke="none"/>
+    <circle cx="840" cy="145" r="4" fill="#161b22"/>
+    <text x="748" y="206" font-size="11.5" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><tspan x="748">You open Find Hub. Google</tspan><tspan x="748" dy="16">returns the encrypted reports.</tspan><tspan x="748" dy="16">Only your key decrypts them,</tspan><tspan x="748" dy="16">so you see the tag on a map.</tspan></text>
+  </g>
+
+  <line x1="232" y1="150" x2="250" y2="150" stroke="#6e7681" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="244.0" y="140" text-anchor="middle" font-size="8.5" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">provisioned</text>
+  <line x1="468" y1="150" x2="486" y2="150" stroke="#6e7681" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="480.0" y="140" text-anchor="middle" font-size="8.5" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">heard nearby</text>
+  <line x1="704" y1="150" x2="722" y2="150" stroke="#6e7681" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="716.0" y="140" text-anchor="middle" font-size="8.5" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">via Google</text>
+  <rect x="24" y="304" width="912" height="146" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <g transform="translate(48,352)">
+    <rect x="-8" y="-10" width="20" height="14" rx="3" fill="none" stroke="#3fb950" stroke-width="2"/>
+    <path d="M -3 -10 v -5 a 5 5 0 0 1 10 0 v 5" fill="none" stroke="#3fb950" stroke-width="2"/>
+  </g>
+  <text x="76" y="330" font-size="14" font-weight="700" fill="#e6edf3">End-to-end encrypted</text>
+  <text x="76" y="354" font-size="12" fill="#9198a1">Google only relays location reports it cannot read, and the tag never learns it was seen. Owner, tag and</text>
+  <text x="76" y="371" font-size="12" fill="#9198a1">finder stay cryptographically separated, so no one on the path can follow the tag or the people near it.</text>
+  <line x1="76" y1="390" x2="920" y2="390" stroke="#30363d" stroke-width="1"/>
+  <g transform="translate(48,424)">
+    <path d="M 2 -14 l 10 4 v 8 c 0 7 -5 11 -10 13 c -5 -2 -10 -6 -10 -13 v -8 Z" fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <text x="76" y="416" font-size="14" font-weight="700" fill="#e6edf3">Anti-stalking (DULT)</text>
+  <text x="76" y="440" font-size="12" fill="#9198a1">A tag separated from its owner can be detected and silenced by any nearby phone, the safety feature a tracker needs.</text>
+</svg>

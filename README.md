@@ -104,6 +104,11 @@ start if any check fails.
 
 ## How it works
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+  <img alt="How esptag works: 1) the owner pairs the tag through the Android Fast Pair sheet and keys are stored on the tag; 2) the tag beacons a rotating encrypted ID over BLE every 2s; 3) any nearby Android silently relays an encrypted location to Google; 4) the owner opens Find Hub and only their key decrypts the reports. End-to-end encrypted, with DULT anti-stalking." src="assets/how-it-works-light.svg" width="100%">
+</picture>
+
 A Bluetooth 5 part (ESP32-C6, C3, S3, …) advertises the Find Hub and Fast Pair frames as two
 concurrent **extended-advertising** sets, each with its own address. The classic ESP32 is Bluetooth
 4.2 and has no extended advertising, so it uses a single **legacy advertiser** carrying one frame at a
